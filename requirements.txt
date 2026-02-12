@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+playwright
+langchain
+langchain-community
+streamlit
+requests
+pydantic
+pillow

@@ -1,0 +1,95 @@
+{
+  "url": "https://play.ezygamers.com/",
+  "tests": [
+    {
+      "id": 9,
+      "action": "Click Back from Tile 6",
+      "expected": "Previous screen displayed",
+      "result": {
+        "status": "failed",
+        "logs": "Could not find visible element: 'Back from Tile 6'"
+      }
+    },
+    {
+      "id": 16,
+      "action": "Click Back from Start screen",
+      "expected": "Previous game displayed",
+      "result": {
+        "status": "failed",
+        "logs": "Could not find visible element: 'Back from Start screen'"
+      }
+    },
+    {
+      "id": 2,
+      "action": "Click 6",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": "Successfully clicked: '6' (Exact Match: True)"
+      }
+    },
+    {
+      "id": 5,
+      "action": "Tap 5 (repeat again)",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": ""
+      }
+    },
+    {
+      "id": 1,
+      "action": "Tap 5",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": ""
+      }
+    },
+    {
+      "id": 11,
+      "action": "Click 5 (quick repeat)",
+      "expected": "Tile selected",
+      "result": {
+        "status": "failed",
+        "logs": "Could not find visible element: '5 (quick repeat)'"
+      }
+    },
+    {
+      "id": 7,
+      "action": "Tap 9",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": ""
+      }
+    },
+    {
+      "id": 15,
+      "action": "Tap 6",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": ""
+      }
+    },
+    {
+      "id": 4,
+      "action": "Click 9",
+      "expected": "Tile selected",
+      "result": {
+        "status": "passed",
+        "logs": "Successfully clicked: '9' (Exact Match: True)"
+      }
+    },
+    {
+      "id": 1,
+      "action": "Tap 5 (tutorial)",
+      "expected": "Tutorial instruction confirmed",
+      "result": {
+        "status": "passed",
+        "logs": ""
+      }
+    }
+  ]
+}
